@@ -1,0 +1,68 @@
+{
+  "spawn": {
+    "sounds": [
+      "thezero:spawn"
+    ]
+  },
+  "ambient": {
+    "sounds": [
+      "thezero:ambient"
+    ]
+  },
+  "hurt": {
+    "sounds": [
+      "thezero:hurt"
+    ]
+  },
+  "death": {
+    "sounds": [
+      "thezero:death"
+    ]
+  },
+  "command": {
+    "sounds": [
+      "thezero:command"
+    ]
+  },
+  "charge": {
+    "sounds": [
+      "thezero:charge"
+    ]
+  },
+  "lightning": {
+    "sounds": [
+      "thezero:lightning"
+    ]
+  },
+  "summon": {
+    "sounds": [
+      "thezero:summon"
+    ]
+  },
+  "teleport": {
+    "sounds": [
+      "thezero:teleport"
+    ]
+  },
+  "wave": {
+    "sounds": [
+      "thezero:wave"
+    ]
+  },
+  "music_phase1": {
+    "sounds": [
+      {
+        "name": "thezero:music_phase1",
+        "stream": true
+      }
+    ]
+  },
+  "music_phase2": {
+    "sounds": [
+      {
+        "name": "thezero:music_phase2",
+        "stream": true
+      }
+    ]
+  }
+}
