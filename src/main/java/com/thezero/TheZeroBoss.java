@@ -258,7 +258,7 @@ public class TheZeroBoss extends Monster {
             case VANISH -> {
                 // 0,6 s na odskoczenie po teleporcie
                 if (attackTick >= 12) {
-                    swing(net.minecraft.world.InteractionHand.MAIN_HAND);
+            
                     if (distanceToSqr(target) < 3.5 * 3.5) target.hurtServer(level, damageSources().mobAttack(this), 12.0F);
                     vanishCooldown = cooldown(160);
                     finishAttack();
